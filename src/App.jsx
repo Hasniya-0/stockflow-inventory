@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react'
-import Sidebar from './components/sidebar.jsx'
+import Sidebar from './components/Sidebar.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Products from './pages/Products.jsx'
 import Categories from './pages/Categories.jsx'
