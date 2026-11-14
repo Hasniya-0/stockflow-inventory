@@ -1,0 +1,187 @@
+
+@import "tailwindcss";
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* React root */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Form elements */
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* StockFlow Search Bar Styling */
+input[aria-label="Search categories"] {
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 44px !important;
+  box-sizing: border-box !important;
+  font-size: 14px;
+}
+
+/* StockFlow Form Modal Design */
+
+.sf-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.sf-modal-card {
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.2);
+}
+
+.sf-modal-content {
+  padding: 44px;
+}
+
+.sf-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 24px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sf-modal-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.sf-modal-description {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.sf-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sf-form-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.sf-form-group input,
+.sf-form-group textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 13px 15px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  background: #ffffff;
+  outline: none;
+}
+
+.sf-form-group input {
+  height: 48px;
+}
+
+.sf-form-group textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.sf-form-group input:focus,
+.sf-form-group textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.sf-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 24px;
+  margin-top: 8px;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 640px) {
+  .sf-modal-content {
+    padding: 24px;
+  }
+
+  .sf-modal-backdrop {
+    padding: 12px;
+  }
+}
+/* Equal Size Modal Buttons */
+
+.sf-form-actions button {
+  min-width: 150px;
+  height: 48px;
+  padding: 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 9px;
+}
+
+@media (max-width: 640px) {
+  .sf-form-actions button {
+    width: 100%;
+  }
+}
